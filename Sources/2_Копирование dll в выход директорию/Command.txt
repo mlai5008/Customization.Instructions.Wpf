@@ -1,0 +1,7 @@
+copy $(TargetPath) ..\ProjectManagement.UI\$(OutDir)$(TargetFileName)
+
+
+<Target Name="PostBuild" AfterTargets="PostBuildEvent">
+	  <Exec Command="copy $(TargetPath) ..\ProjectManagement.UI\$(OutDir)$(TargetFileName)" />
+	  <Message Importance="High" Text="# Copy file $(TargetFileName) to ..\ProjectManagement.UI\$(OutDir)" />
+  </Target>
